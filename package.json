@@ -1,0 +1,11 @@
+{
+  "name": "xuper-mpv",
+  "version": "1.0.0",
+  "private": true,
+  "description": "libmpv child-surface bridge for Xpr-DL (embeds mpv video in the Electron window)",
+  "main": "index.js",
+  "gypfile": true,
+  "dependencies": {
+    "node-addon-api": "^8.0.0"
+  }
+}
