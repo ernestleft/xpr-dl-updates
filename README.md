@@ -1,6 +1,6 @@
 # xpr-dl-updates
 
-Public native runtime and source for **Xpr-DL PC**. The application repository
+Public native runtime and source for **Xpr-DL**. The application repository
 stays private; this repository only hosts the pieces other people need to build
 or run the native mpv dependency.
 
