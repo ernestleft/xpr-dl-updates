@@ -51,18 +51,6 @@ The output is `build/Release/xuper_mpv.node`.
 `update-url.txt` at its raw URL when you want the app to use it. The `assets`
 and `sha256` entries stay empty until there is a downloadable release.
 
-## Splash texts
-
-`splash.json` holds the two texts shown on the loading screen: `message` (the
-custom line) and `credit` (the bottom credit). They are stored as base32 + XOR,
-not plain text. To generate a new value:
-
-```powershell
-node tools/encode-splash.js "¿Qué es la realidad?"
-```
-
-Paste the output into `splash.json`; the app reads it on every boot.
-
 ## License
 
 Third-party components keep their own licenses. See [NOTICE.md](NOTICE.md) and
